@@ -16,7 +16,7 @@ jobs:
         compiler_version: [3.10.10, 3.10.9, 3.10.8]
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Prepare Test Script
         run: echo 'main() {}' > ci_test.pwn
